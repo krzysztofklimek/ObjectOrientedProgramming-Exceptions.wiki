@@ -1,0 +1,1 @@
+![](https://github.com/KrzysztofKlimek/ObjectOrientedProgramming-Exceptions/blob/master/UML.png)
